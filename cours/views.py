@@ -13,6 +13,7 @@ def liste_cours(request):
 def acceuil(request):
             return render(request,'cours/acceuil.html')
 
+#ajouter cours
 @login_required
 def ajouter_cours(request):
         form = CoursForm()
